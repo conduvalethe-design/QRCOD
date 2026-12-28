@@ -38,31 +38,29 @@
   .cambox{position:relative;width:100%;aspect-ratio:1;background:#000;border-radius:var(--r);overflow:hidden;margin-bottom:10px;}
   #vid{width:100%;height:100%;object-fit:cover;display:block;}
   .ov{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;pointer-events:none;}
-  .frame{width:64%;aspect-ratio:1;border:2.5px solid rgba(255,255,255,0.6);border-radius:10px;position:relative;transition:border-color .15s,box-shadow .15s;}
-  .frame.hit{border-color:#4ade80;box-shadow:0 0 0 3px rgba(74,222,128,.35);}
+  .frame{width:64%;aspect-ratio:1;border:2.5px solid rgba(255,255,255,0.6);border-radius:10px;position:relative;transition:border-color .15s;}
+  .frame.hit{border-color:#4ade80;}
   .corner{position:absolute;width:22px;height:22px;}
   .tl{top:-2px;left:-2px;border-top:3px solid #fff;border-left:3px solid #fff;border-radius:4px 0 0 0;}
   .tr{top:-2px;right:-2px;border-top:3px solid #fff;border-right:3px solid #fff;border-radius:0 4px 0 0;}
   .bl{bottom:-2px;left:-2px;border-bottom:3px solid #fff;border-left:3px solid #fff;border-radius:0 0 0 4px;}
   .br{bottom:-2px;right:-2px;border-bottom:3px solid #fff;border-right:3px solid #fff;border-radius:0 0 4px 0;}
-  .sline{position:absolute;left:4%;right:4%;height:2px;background:linear-gradient(90deg,transparent,rgba(255,255,255,.85),transparent);animation:sl 2s ease-in-out infinite;}
-  @keyframes sl{0%,100%{top:6%}50%{top:90%}}
   .idle{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;color:rgba(255,255,255,.65);font-size:13px;gap:8px;}
   .zrow{display:none;align-items:center;gap:10px;margin-bottom:10px;}
   .zrow.on{display:flex;}
   .zrow label{font-size:12px;color:var(--t2);white-space:nowrap;}
   .zrow input{flex:1;}
   .zv{font-size:12px;color:var(--t2);min-width:28px;text-align:right;}
-  .flash{background:var(--gbg);border:0.5px solid var(--gb);border-radius:var(--rs);padding:10px 14px;margin-bottom:10px;display:none;align-items:center;gap:10px;}
-  .flash.on{display:flex;}
-  .flash-code{font-size:14px;font-weight:700;color:var(--green);flex:1;word-break:break-all;}
+  .flash{background:var(--gbg);border:0.5px solid var(--gb);border-radius:var(--rs);padding:10px 14px;margin-bottom:10px;display:none;}
+  .flash.on{display:block;}
+  .flash-code{font-size:14px;font-weight:700;color:var(--green);word-break:break-all;}
   .flash-lbl{font-size:11px;color:var(--t2);margin-bottom:2px;}
   .counter-row{display:flex;gap:8px;margin-bottom:10px;}
   .cnt{flex:1;background:var(--surface);border:0.5px solid var(--border);border-radius:var(--rs);padding:10px;text-align:center;}
   .cnum{font-size:22px;font-weight:700;letter-spacing:-1px;}
   .clbl{font-size:11px;color:var(--t2);margin-top:1px;}
-  .btn{width:100%;padding:13px;border-radius:var(--rs);font-size:14px;font-weight:600;cursor:pointer;border:0.5px solid var(--bmed);background:var(--surface);color:var(--text);margin-bottom:8px;display:flex;align-items:center;justify-content:center;gap:8px;transition:transform .1s;}
-  .btn:active{transform:scale(.97);}
+  .btn{width:100%;padding:13px;border-radius:var(--rs);font-size:14px;font-weight:600;cursor:pointer;border:0.5px solid var(--bmed);background:var(--surface);color:var(--text);margin-bottom:8px;display:flex;align-items:center;justify-content:center;gap:8px;}
+  .btn:active{opacity:.8;}
   .pri{background:var(--text);color:var(--bg);border-color:transparent;}
   .dng{background:var(--rbg);color:var(--red);border-color:var(--rb);}
   .info-box{background:var(--bbg);border-radius:var(--rs);padding:10px 12px;margin-bottom:10px;font-size:12px;color:var(--blue);line-height:1.5;display:none;}
@@ -70,14 +68,13 @@
   .list-header{display:flex;align-items:center;justify-content:space-between;margin-bottom:8px;}
   .list-title{font-size:14px;font-weight:600;}
   .copy-all-btn{padding:7px 14px;border-radius:var(--rs);font-size:13px;font-weight:600;background:var(--text);color:var(--bg);border:none;cursor:pointer;}
-  .copy-all-btn:active{opacity:.8;}
   .code-list{background:var(--surface);border:0.5px solid var(--border);border-radius:var(--r);overflow:hidden;margin-bottom:10px;}
   .code-item{display:flex;align-items:center;gap:10px;padding:11px 14px;border-bottom:0.5px solid var(--border);}
   .code-item:last-child{border-bottom:none;}
-  .code-num{font-size:11px;color:var(--t3);width:18px;text-align:right;flex-shrink:0;}
+  .code-num{font-size:11px;color:var(--t3);width:24px;text-align:right;flex-shrink:0;}
   .code-val{flex:1;font-size:14px;font-weight:500;word-break:break-all;}
   .code-time{font-size:11px;color:var(--t3);flex-shrink:0;}
-  .code-del{background:none;border:none;color:var(--t3);font-size:18px;cursor:pointer;padding:0 2px;flex-shrink:0;}
+  .code-del{background:none;border:none;color:var(--t3);font-size:20px;cursor:pointer;padding:0 4px;flex-shrink:0;}
   .empty-list{padding:28px;text-align:center;color:var(--t3);font-size:13px;}
   .card{background:var(--surface);border:0.5px solid var(--border);border-radius:var(--r);padding:16px;margin-bottom:14px;}
   .ctitle{font-size:15px;font-weight:600;margin-bottom:10px;}
@@ -85,9 +82,7 @@
   input[type=url]{width:100%;padding:12px 14px;border-radius:var(--rs);border:0.5px solid var(--bmed);background:var(--bg);color:var(--text);font-size:14px;margin-bottom:14px;-webkit-appearance:none;}
   .mok{font-size:13px;color:var(--green);margin-top:8px;display:none;font-weight:500;}
   .mok.on{display:block;}
-  .srow{display:flex;gap:10px;margin-bottom:10px;align-items:flex-start;}
-  .sbadge{width:22px;height:22px;border-radius:50%;background:var(--bbg);color:var(--blue);font-size:11px;font-weight:700;display:flex;align-items:center;justify-content:center;flex-shrink:0;margin-top:1px;}
-  .stxt{font-size:13px;color:var(--t2);line-height:1.55;}
+  .stxt{font-size:13px;color:var(--t2);line-height:1.55;margin-bottom:10px;}
   .stxt strong{color:var(--text);font-weight:600;}
   .cblk{background:var(--bg);border-radius:var(--rs);border:0.5px solid var(--border);padding:12px;font-family:'Menlo','Courier New',monospace;font-size:11px;line-height:1.6;white-space:pre-wrap;word-break:break-all;margin-bottom:8px;}
 </style>
@@ -96,7 +91,7 @@
 <div class="topbar">
   <div>
     <div class="topbar-title">Estoque QR</div>
-    <div class="tsub" id="tsub">Pronto para escanear</div>
+    <div class="tsub">Pronto para escanear</div>
   </div>
   <span id="badge" style="font-size:13px;font-weight:700;color:var(--green);"></span>
 </div>
@@ -122,7 +117,6 @@
         <div class="frame" id="fr">
           <div class="corner tl"></div><div class="corner tr"></div>
           <div class="corner bl"></div><div class="corner br"></div>
-          <div class="sline"></div>
         </div>
       </div>
     </div>
@@ -132,9 +126,7 @@
       <span class="zv" id="zv">1×</span>
     </div>
     <div class="info-box" id="ibox"></div>
-    <div class="flash" id="flash">
-      <div><div class="flash-lbl">Código lido ✓</div><div class="flash-code" id="fc"></div></div>
-    </div>
+    <div class="flash" id="flash"><div class="flash-lbl">Código lido ✓</div><div class="flash-code" id="fc"></div></div>
     <div class="counter-row">
       <div class="cnt"><div class="cnum" id="ctot">0</div><div class="clbl">lidos</div></div>
       <div class="cnt"><div class="cnum" id="cdup">0</div><div class="clbl">duplicados</div></div>
@@ -148,14 +140,14 @@
       <div class="list-title">Códigos (<span id="lcount">0</span>)</div>
       <button class="copy-all-btn" onclick="copyAll()">📋 Copiar todos</button>
     </div>
-    <div class="code-list" id="clist"><div class="empty-list">Nenhum código ainda.</div></div>
+    <div class="code-list" id="clist"></div>
     <button class="btn dng" onclick="clearAll()">🗑 Limpar lista</button>
   </div>
 
   <div class="page" id="pc">
     <div class="card">
-      <div class="ctitle">Envio automático (opcional)</div>
-      <div class="srow"><div class="sbadge">1</div><div class="stxt">No Google Sheets, vá em <strong>Extensões → Apps Script</strong> e adicione no final do <strong>Código.gs</strong></div></div>
+      <div class="ctitle">Envio automático ao Google Sheets (opcional)</div>
+      <div class="stxt">No Google Sheets: <strong>Extensões → Apps Script</strong>. Adicione no final do <strong>Código.gs</strong>:</div>
       <div class="cblk" id="scr">function doPost(e) {
   const sheet = SpreadsheetApp
     .getActiveSpreadsheet()
@@ -170,7 +162,7 @@
   return ContentService.createTextResponse("ok");
 }</div>
       <button class="btn" style="margin-bottom:12px" onclick="cpS(this)">📋 Copiar script</button>
-      <div class="srow"><div class="sbadge">2</div><div class="stxt"><strong>Implantar → Novo deploy</strong> como Web App, acesso: <strong>Qualquer pessoa</strong></div></div>
+      <div class="stxt">Depois: <strong>Implantar → Novo deploy</strong> como Web App, acesso <strong>Qualquer pessoa</strong>, e cole a URL abaixo.</div>
       <div class="flbl">URL do Web App</div>
       <input type="url" id="iurl" placeholder="https://script.google.com/macros/s/...">
       <button class="btn pri" onclick="saveConf()">💾 Salvar</button>
@@ -179,158 +171,185 @@
   </div>
 </div>
 
+<script src="https://cdnjs.cloudflare.com/ajax/libs/jsqr/1.4.0/jsQR.min.js"></script>
 <script>
-let codes=[], active=false, stream=null, raf=null, vtrack=null, detector=null;
-let lastCode='', lastT=0, dups=0;
-const COOL=3000;
-const cv2=document.createElement('canvas'), cx2=cv2.getContext('2d');
+const $=id=>document.getElementById(id);
+const SCAN_INTERVAL=140;          // ms entre leituras (~7/s) — evita travar o celular
+const COOL=3000;                  // ms para ignorar o mesmo código
+const WANTED=['qr_code','data_matrix','code_128','code_39','ean_13','ean_8','itf','pdf417','aztec'];
 
+let codes=[], active=false, stream=null, raf=null, vtrack=null, detector=null;
+let busy=false, lastRun=0, frameN=0, errs=0, lastCode='', lastT=0, dups=0;
+const cv=document.createElement('canvas');
+const cx=cv.getContext('2d',{willReadFrequently:true});
+
+/* ── persistência ── */
+function load(){try{codes=JSON.parse(localStorage.getItem('qr_codes')||'[]');}catch(e){codes=[];}}
+function save(){try{localStorage.setItem('qr_codes',JSON.stringify(codes.slice(0,2000)));}catch(e){}}
+function counts(){
+  const n=codes.length;
+  $('ctot').textContent=n;$('tab-count').textContent=n;$('lcount').textContent=n;
+  $('badge').textContent=n?n+'✓':'';
+}
+
+/* ── abas ── */
 function showTab(t){
   ['s','l','c'].forEach((id,i)=>{
-    document.getElementById('p'+id).classList.toggle('on',id===t);
+    $('p'+id).classList.toggle('on',id===t);
     document.querySelectorAll('.tab')[i].classList.toggle('on',id===t);
   });
   if(t==='l')renderList();
 }
-const gurl=()=>localStorage.getItem('qr_url')||'';
-function saveConf(){localStorage.setItem('qr_url',document.getElementById('iurl').value.trim());const m=document.getElementById('mok');m.classList.add('on');setTimeout(()=>m.classList.remove('on'),2000);}
-function cpS(btn){navigator.clipboard.writeText(document.getElementById('scr').textContent).catch(()=>{});btn.textContent='✓ Copiado!';setTimeout(()=>btn.textContent='📋 Copiar script',2000);}
-function doZoom(v){document.getElementById('zv').textContent=parseFloat(v).toFixed(1)+'×';if(!vtrack)return;try{const c=vtrack.getCapabilities();if(c&&c.zoom){const z=c.zoom.min+(c.zoom.max-c.zoom.min)*((v-1)/4);vtrack.applyConstraints({advanced:[{zoom:z}]});}}catch(e){}}
 
-function showInfo(msg,type){
-  const b=document.getElementById('ibox');
-  b.textContent=msg;b.className='info-box on';
-  if(type==='err')b.style.cssText='background:var(--rbg);border-radius:var(--rs);padding:10px 12px;margin-bottom:10px;font-size:12px;color:var(--red);line-height:1.5;display:block;';
-  else b.style.cssText='';
+/* ── config ── */
+const gurl=()=>localStorage.getItem('qr_url')||'';
+function saveConf(){localStorage.setItem('qr_url',$('iurl').value.trim());const m=$('mok');m.classList.add('on');setTimeout(()=>m.classList.remove('on'),2000);}
+function cpS(b){navigator.clipboard.writeText($('scr').textContent).catch(()=>{});b.textContent='✓ Copiado!';setTimeout(()=>b.textContent='📋 Copiar script',2000);}
+function showInfo(m){const b=$('ibox');b.textContent=m;b.classList.add('on');}
+
+/* ── zoom ── */
+function doZoom(v){
+  $('zv').textContent=parseFloat(v).toFixed(1)+'×';
+  if(!vtrack)return;
+  try{const c=vtrack.getCapabilities();if(c&&c.zoom){vtrack.applyConstraints({advanced:[{zoom:c.zoom.min+(c.zoom.max-c.zoom.min)*((v-1)/4)}]});}}catch(e){}
 }
 
+/* ── câmera ── */
 async function toggle(){
   if(active){stopScan();return;}
-  const btn=document.getElementById('btnc');
-  btn.disabled=true;document.getElementById('btxt').textContent='Abrindo...';
+  const btn=$('btnc');
+  btn.disabled=true;$('btxt').textContent='Abrindo...';
   try{
-    // Try native BarcodeDetector first (Chrome Android)
+    detector=null;errs=0;
     if('BarcodeDetector' in window){
-      const formats=await BarcodeDetector.getSupportedFormats();
-      detector=new BarcodeDetector({formats});
-      showInfo('✓ Usando leitor nativo do Android — máxima compatibilidade');
-    } else {
-      detector=null;
-      showInfo('Usando leitor JS — pode ter dificuldade com reflexo no plástico');
+      try{
+        const sup=await BarcodeDetector.getSupportedFormats();
+        const f=WANTED.filter(x=>sup.includes(x));
+        detector=new BarcodeDetector({formats:f.length?f:sup});
+        showInfo('✓ Leitor nativo do Android ativo');
+      }catch(e){detector=null;}
     }
+    if(!detector)showInfo('Leitor alternativo ativo (JS)');
 
-    stream=await navigator.mediaDevices.getUserMedia({
-      video:{facingMode:{exact:'environment'},width:{ideal:1920},height:{ideal:1920}},audio:false
-    }).catch(()=>navigator.mediaDevices.getUserMedia({
-      video:{facingMode:'environment',width:{ideal:1920},height:{ideal:1920}},audio:false
-    }));
+    const base={width:{ideal:1280},height:{ideal:1280}};
+    stream=await navigator.mediaDevices.getUserMedia({video:{facingMode:{exact:'environment'},...base},audio:false})
+      .catch(()=>navigator.mediaDevices.getUserMedia({video:{facingMode:'environment',...base},audio:false}));
+
     vtrack=stream.getVideoTracks()[0];
     try{
       const caps=vtrack.getCapabilities();
-      const adv={};
-      if(caps.focusMode?.includes('continuous'))adv.focusMode='continuous';
-      if(caps.zoom)document.getElementById('zr').classList.add('on');
-      if(Object.keys(adv).length)await vtrack.applyConstraints({advanced:[adv]});
+      if(caps.focusMode&&caps.focusMode.includes('continuous'))await vtrack.applyConstraints({advanced:[{focusMode:'continuous'}]});
+      if(caps.zoom)$('zr').classList.add('on');
     }catch(e){}
 
-    const vid=document.getElementById('vid');
+    const vid=$('vid');
     vid.srcObject=stream;await vid.play();
-    document.getElementById('idle').style.display='none';
-    document.getElementById('ov').style.display='flex';
-    active=true;
-    document.getElementById('bico').textContent='⏹';
-    document.getElementById('btxt').textContent='Parar câmera';
+    $('idle').style.display='none';
+    $('ov').style.display='flex';
+    active=true;busy=false;lastRun=0;frameN=0;
+    $('bico').textContent='⏹';$('btxt').textContent='Parar câmera';
     btn.className='btn';btn.disabled=false;
-    tick();
+    raf=requestAnimationFrame(loop);
   }catch(err){
     btn.disabled=false;
-    document.getElementById('btxt').textContent='Câmera negada — libere nas configurações';
-    document.getElementById('bico').textContent='❌';
-    btn.className='btn dng';
+    $('btxt').textContent='Câmera negada — libere nas configurações do site';
+    $('bico').textContent='❌';btn.className='btn dng';
   }
 }
 
 function stopScan(){
   active=false;cancelAnimationFrame(raf);
   if(stream){stream.getTracks().forEach(t=>t.stop());stream=null;}
-  vtrack=null;detector=null;
-  document.getElementById('vid').srcObject=null;
-  document.getElementById('idle').style.display='flex';
-  document.getElementById('ov').style.display='none';
-  document.getElementById('zr').classList.remove('on');
-  document.getElementById('ibox').classList.remove('on');
-  document.getElementById('bico').textContent='📷';
-  document.getElementById('btxt').textContent='Iniciar câmera';
-  document.getElementById('btnc').className='btn pri';
+  vtrack=null;detector=null;busy=false;
+  $('vid').srcObject=null;
+  $('idle').style.display='flex';$('ov').style.display='none';
+  $('zr').classList.remove('on');$('ibox').classList.remove('on');
+  $('fr').classList.remove('hit');
+  $('bico').textContent='📷';$('btxt').textContent='Iniciar câmera';
+  $('btnc').className='btn pri';
 }
 
-async function tick(){
+// desliga a câmera quando o app vai para segundo plano
+document.addEventListener('visibilitychange',()=>{if(document.hidden&&active)stopScan();});
+
+/* ── loop de leitura (limitado, sem chamadas sobrepostas) ── */
+function loop(ts){
   if(!active)return;
-  const vid=document.getElementById('vid');
-  if(vid.readyState===vid.HAVE_ENOUGH_DATA){
+  raf=requestAnimationFrame(loop);
+  if(busy||ts-lastRun<SCAN_INTERVAL)return;
+  lastRun=ts;
+  scanFrame();
+}
+
+async function scanFrame(){
+  busy=true;
+  try{
+    const vid=$('vid');
+    if(vid.readyState<2||!vid.videoWidth)return;
     let code=null;
 
     if(detector){
-      // Native BarcodeDetector — reads directly from video element, handles glare
       try{
-        const results=await detector.detect(vid);
-        if(results.length>0) code=results[0].rawValue;
-      }catch(e){}
-    }
-
-    if(!code){
-      // Fallback: jsQR with multiple strategies
-      const W=vid.videoWidth,H=vid.videoHeight;
-      cv2.width=W;cv2.height=H;
-      cx2.drawImage(vid,0,0);
-      const jsqr=window.jsQR;
-      if(jsqr){
-        let q=jsqr(cx2.getImageData(0,0,W,H).data,W,H,{inversionAttempts:'attemptBoth'});
-        if(!q){cx2.filter='contrast(3) grayscale(1)';cx2.drawImage(vid,0,0);cx2.filter='none';q=jsqr(cx2.getImageData(0,0,W,H).data,W,H,{inversionAttempts:'attemptBoth'});}
-        if(q) code=q.data;
+        const r=await detector.detect(vid);
+        if(r.length)code=r[0].rawValue;
+        errs=0;
+      }catch(e){
+        if(++errs>=5){detector=null;showInfo('Leitor alternativo ativo (JS)');}
       }
     }
 
-    const fr=document.getElementById('fr');
+    if(!detector&&!code&&window.jsQR){
+      // reduz a imagem antes de processar — muito mais leve
+      const scale=Math.min(1,640/Math.max(vid.videoWidth,vid.videoHeight));
+      const W=Math.round(vid.videoWidth*scale),H=Math.round(vid.videoHeight*scale);
+      cv.width=W;cv.height=H;
+      frameN++;
+      cx.filter=(frameN%2===0)?'contrast(2.5) grayscale(1)':'none';
+      cx.drawImage(vid,0,0,W,H);
+      cx.filter='none';
+      const q=jsQR(cx.getImageData(0,0,W,H).data,W,H,{inversionAttempts:'attemptBoth'});
+      if(q)code=q.data;
+    }
+
+    const fr=$('fr');
     if(code){
       fr.classList.add('hit');
       const now=Date.now();
       if(code!==lastCode||now-lastT>COOL){lastCode=code;lastT=now;onCode(code);}
-    } else {
+    }else{
       fr.classList.remove('hit');
     }
+  }finally{
+    busy=false;
   }
-  raf=requestAnimationFrame(tick);
 }
 
-async function onCode(code){
+/* ── código lido ── */
+function onCode(code){
   if(navigator.vibrate)navigator.vibrate(80);
-  const isDup=codes.some(c=>c.code===code);
-  if(isDup){dups++;document.getElementById('cdup').textContent=dups;return;}
-  codes.unshift({code,time:new Date()});
-  const n=codes.length;
-  document.getElementById('ctot').textContent=n;
-  document.getElementById('tab-count').textContent=n;
-  document.getElementById('lcount').textContent=n;
-  document.getElementById('badge').textContent=n+'✓';
-  document.getElementById('fc').textContent=code;
-  document.getElementById('flash').classList.add('on');
-  setTimeout(()=>document.getElementById('flash').classList.remove('on'),2500);
+  if(codes.some(c=>c.code===code)){dups++;$('cdup').textContent=dups;return;}
+  codes.unshift({code,time:Date.now()});
+  save();counts();
+  $('fc').textContent=code;
+  const f=$('flash');f.classList.add('on');
+  clearTimeout(onCode._t);onCode._t=setTimeout(()=>f.classList.remove('on'),2500);
   const url=gurl();
-  if(url){try{await fetch(url,{method:'POST',body:JSON.stringify({code,ts:new Date().toISOString()}),headers:{'Content-Type':'application/json'}});}catch(e){}}
+  if(url){fetch(url,{method:'POST',mode:'no-cors',body:JSON.stringify({code,ts:new Date().toISOString()})}).catch(()=>{});}
 }
 
+/* ── lista ── */
+function esc(s){return String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));}
 function renderList(){
-  const el=document.getElementById('clist');
-  document.getElementById('lcount').textContent=codes.length;
+  const el=$('clist');
+  $('lcount').textContent=codes.length;
   if(!codes.length){el.innerHTML='<div class="empty-list">Nenhum código ainda.</div>';return;}
-  el.innerHTML=codes.map((c,i)=>`
+  el.innerHTML=codes.slice(0,300).map((c,i)=>`
     <div class="code-item" onclick="copyOne(${i},this)">
       <span class="code-num">${codes.length-i}</span>
-      <span class="code-val">${c.code}</span>
-      <span class="code-time">${c.time.toLocaleTimeString('pt-BR',{hour:'2-digit',minute:'2-digit'})}</span>
+      <span class="code-val">${esc(c.code)}</span>
+      <span class="code-time">${new Date(c.time).toLocaleTimeString('pt-BR',{hour:'2-digit',minute:'2-digit'})}</span>
       <button class="code-del" onclick="event.stopPropagation();delCode(${i})">×</button>
-    </div>`).join('');
+    </div>`).join('')+(codes.length>300?`<div class="empty-list">Mostrando os 300 mais recentes. "Copiar todos" copia a lista completa.</div>`:'');
 }
 function copyOne(i,el){navigator.clipboard.writeText(codes[i].code).catch(()=>{});el.style.background='var(--gbg)';setTimeout(()=>el.style.background='',600);}
 function copyAll(){
@@ -339,12 +358,16 @@ function copyAll(){
     const b=document.querySelector('.copy-all-btn');b.textContent='✓ Copiado!';setTimeout(()=>b.textContent='📋 Copiar todos',2000);
   }).catch(()=>{});
 }
-function delCode(i){codes.splice(i,1);document.getElementById('ctot').textContent=codes.length;document.getElementById('tab-count').textContent=codes.length;renderList();}
-function clearAll(){if(!confirm('Limpar lista?'))return;codes=[];dups=0;['ctot','cdup','tab-count'].forEach(id=>document.getElementById(id).textContent='0');document.getElementById('badge').textContent='';document.getElementById('flash').classList.remove('on');renderList();}
+function delCode(i){codes.splice(i,1);save();counts();renderList();}
+function clearAll(){
+  if(!confirm('Limpar toda a lista?'))return;
+  codes=[];dups=0;save();counts();$('cdup').textContent='0';$('flash').classList.remove('on');renderList();
+}
 
-window.addEventListener('load',()=>{const u=gurl();if(u)document.getElementById('iurl').value=u;});
+window.addEventListener('load',()=>{
+  load();counts();renderList();
+  const u=gurl();if(u)$('iurl').value=u;
+});
 </script>
-<!-- jsQR as fallback -->
-<script src="https://cdnjs.cloudflare.com/ajax/libs/jsqr/1.4.0/jsQR.min.js"></script>
 </body>
 </html>
